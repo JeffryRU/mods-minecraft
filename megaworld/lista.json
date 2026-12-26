@@ -11,9 +11,9 @@
   "Al día: Minecraft Comes Alive, Carry On, Sophisticated Core, AzureLib y Moonlight."
  ],
  "programa": {
-  "version": 7,
-  "url": "archivos/MegaWorld-a1df0ee9435d7cbc.exe",
-  "sha256": "a1df0ee9435d7cbc9eadf5fac3ac1e578d45344dad74305a77f1e20b9f835839"
+  "version": 8,
+  "url": "archivos/MegaWorld-d0f4e2e0787545e7.exe",
+  "sha256": "d0f4e2e0787545e7683a44476d3d169eb1e254269aaff4003a87f275efd83a38"
  },
  "anteriores": [
   "AmbientSounds_FORGE_v6.4.0_mc1.20.1.jar",

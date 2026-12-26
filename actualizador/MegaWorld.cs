@@ -34,7 +34,7 @@ class Plan {
 }
 
 static class Motor {
-    public const int VERSION = 7; public const int FORMATO = 1;
+    public const int VERSION = 8; public const int FORMATO = 1;
     public static string Casa = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MegaWorld"), Datos = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
     static readonly JavaScriptSerializer J = new JavaScriptSerializer { MaxJsonLength = 1 << 26 };
 
@@ -251,17 +251,17 @@ class Ventana : Form {
     }
 }
 
-/// Pregunta la contraseña del servidor. Yes: correcta. No: instala sin el servidor.
+/// Pregunta la clave del modpack: la que descifra la IP y la página, no la de encender el servidor. Yes: correcta. No: instala sin el servidor.
 class Pide : Form {
     public string ip, web; readonly TextBox t = new TextBox(); readonly Label m = new Label(); readonly Boton si = new Boton(), no = new Boton(); bool prueba;
     public Pide(Sobre so, float s, Icon ic, string sin) {
         Func<double, int> P = x => (int)Math.Round(x * s); Text = "MegaWorld"; Icon = ic; AutoScaleMode = AutoScaleMode.None; ClientSize = new Size(P(430), P(196)); FormBorderStyle = FormBorderStyle.FixedDialog; MaximizeBox = MinimizeBox = false; ShowInTaskbar = false; StartPosition = FormStartPosition.CenterParent; BackColor = Color.FromArgb(22, 24, 32); ForeColor = Color.FromArgb(236, 238, 244); Font = new Font("Segoe UI", 9.5f);
-        var g = new Label { Text = "Contraseña del servidor", Font = new Font("Segoe UI Semibold", 13f) }; g.SetBounds(P(20), P(14), P(390), P(28)); m.Text = "Te la da quien te pasó el modpack."; m.ForeColor = Color.FromArgb(160, 167, 184); m.SetBounds(P(21), P(46), P(390), P(22));
+        var g = new Label { Text = "Clave del modpack", Font = new Font("Segoe UI Semibold", 13f) }; g.SetBounds(P(20), P(14), P(390), P(28)); m.Text = "Te la da quien te pasó el modpack. No es la de encender el servidor."; m.ForeColor = Color.FromArgb(160, 167, 184); m.SetBounds(P(21), P(46), P(390), P(22));
         t.UseSystemPasswordChar = true; t.Font = new Font("Segoe UI", 12f); t.BackColor = Color.FromArgb(38, 42, 54); t.ForeColor = ForeColor; t.BorderStyle = BorderStyle.FixedSingle; t.SetBounds(P(22), P(78), P(386), P(30));
         si.Text = "Continuar"; si.Font = new Font("Segoe UI Semibold", 10.5f); si.SetBounds(P(238), P(136), P(170), P(38)); no.Text = sin; no.fondo = Color.FromArgb(48, 53, 68); no.Font = new Font("Segoe UI", 9.5f); no.SetBounds(P(22), P(136), P(170), P(38));
         Controls.AddRange(new Control[] { g, m, t, si, no }); no.Click += (o, e) => { if (!prueba) DialogResult = DialogResult.No; }; Action va = () => {
             if (prueba || t.Text.Trim() == "") return; string c = t.Text; prueba = true; si.Enabled = no.Enabled = t.Enabled = false; m.ForeColor = Color.FromArgb(160, 167, 184); m.Text = "Comprobando...";
-            new Thread(() => { string r = null; try { r = Clave.Abre(so, c); } catch (Exception) { } try { BeginInvoke((Action)(() => { prueba = false; si.Enabled = no.Enabled = t.Enabled = true; if (r != null) { var q = r.Split('\n'); ip = q[0].Trim(); web = q.Length > 1 ? q[1].Trim() : null; DialogResult = DialogResult.Yes; return; } m.ForeColor = Color.FromArgb(240, 130, 110); m.Text = "Esa no es. Revisa mayúsculas y espacios."; t.SelectAll(); t.Focus(); })); } catch (Exception) { } }) { IsBackground = true }.Start(); };
+            new Thread(() => { string r = null; try { r = Clave.Abre(so, c); } catch (Exception) { } try { BeginInvoke((Action)(() => { prueba = false; si.Enabled = no.Enabled = t.Enabled = true; if (r != null) { var q = r.Split('\n'); ip = q[0].Trim(); web = q.Length > 1 ? q[1].Trim() : null; DialogResult = DialogResult.Yes; return; } m.ForeColor = Color.FromArgb(240, 130, 110); m.Text = "Esa no es la clave. Revisa mayúsculas y espacios."; t.SelectAll(); t.Focus(); })); } catch (Exception) { } }) { IsBackground = true }.Start(); };
         si.Click += (o, e) => va(); t.KeyDown += (o, e) => { if (e.KeyCode == Keys.Enter) { e.SuppressKeyPress = true; va(); } }; Shown += (o, e) => t.Focus();
     }
 }
@@ -276,7 +276,7 @@ static class Entrada {
     }
     /// Sin ventana, para las pruebas: escribe lo que haria (o lo hace) y sale con 0 si queda al dia.
     static int Callado(string url, string dir, bool mira, bool? debil, string tipo, bool inst, string clave) {
-        try { var l = Motor.Baja(url); if (inst) { if (clave != null && l.instalar.ipCifrada != null) { l.instalar.ip = Clave.Abre(l.instalar.ipCifrada, clave); if (l.instalar.ip == null) throw new Aviso("Esa no es la contraseña del servidor."); l.instalar.ip = l.instalar.ip.Split('\n')[0].Trim(); } string di = Motor.De(tipo); var pi = Motor.Mira(l, di, debil, true); string u = null; Instalador.Haz(l, pi, tipo == "oficial", (a, b, c) => { if (c == 0 && a != u) Console.WriteLine(u = a); }, () => false); pi = Motor.Mira(l, di, pi.debil); Console.WriteLine((pi.AlDia ? "INSTALADO " + l.version : "SIGUE MAL") + "\r\n" + Ventana.Pasos(l, di, tipo == "oficial")); return pi.AlDia ? 0 : 3; } var aj = Motor.Lee(); if (tipo != null) { aj.tipo = tipo; aj.carpeta = null; } dir = dir ?? Motor.Busca(aj); if (dir == null || !Motor.Es(dir)) throw new Aviso("No encuentro MegaWorld"); var p = Motor.Mira(l, dir, debil); Console.WriteLine("tenia " + p.tenia + " bajar " + p.bajar.Count + " (" + Motor.Mb(p.Peso) + ") quitar " + p.quitar.Count + " tuyos " + p.tuyos + " debil " + p.debil); foreach (var m in p.bajar) Console.WriteLine("  + " + m.archivo); foreach (var f in p.quitar) Console.WriteLine("  - " + Path.GetFileName(f)); if (mira) return p.AlDia ? 0 : 2; if (!p.AlDia) Motor.Aplica(l, p, (a, b, c) => { }, () => false); p = Motor.Mira(l, dir, p.debil); Console.WriteLine(p.AlDia ? "AL DIA " + l.version : "SIGUE MAL"); return p.AlDia ? 0 : 3; }
+        try { var l = Motor.Baja(url); if (inst) { if (clave != null && l.instalar.ipCifrada != null) { l.instalar.ip = Clave.Abre(l.instalar.ipCifrada, clave); if (l.instalar.ip == null) throw new Aviso("Esa no es la clave del modpack."); l.instalar.ip = l.instalar.ip.Split('\n')[0].Trim(); } string di = Motor.De(tipo); var pi = Motor.Mira(l, di, debil, true); string u = null; Instalador.Haz(l, pi, tipo == "oficial", (a, b, c) => { if (c == 0 && a != u) Console.WriteLine(u = a); }, () => false); pi = Motor.Mira(l, di, pi.debil); Console.WriteLine((pi.AlDia ? "INSTALADO " + l.version : "SIGUE MAL") + "\r\n" + Ventana.Pasos(l, di, tipo == "oficial")); return pi.AlDia ? 0 : 3; } var aj = Motor.Lee(); if (tipo != null) { aj.tipo = tipo; aj.carpeta = null; } dir = dir ?? Motor.Busca(aj); if (dir == null || !Motor.Es(dir)) throw new Aviso("No encuentro MegaWorld"); var p = Motor.Mira(l, dir, debil); Console.WriteLine("tenia " + p.tenia + " bajar " + p.bajar.Count + " (" + Motor.Mb(p.Peso) + ") quitar " + p.quitar.Count + " tuyos " + p.tuyos + " debil " + p.debil); foreach (var m in p.bajar) Console.WriteLine("  + " + m.archivo); foreach (var f in p.quitar) Console.WriteLine("  - " + Path.GetFileName(f)); if (mira) return p.AlDia ? 0 : 2; if (!p.AlDia) Motor.Aplica(l, p, (a, b, c) => { }, () => false); p = Motor.Mira(l, dir, p.debil); Console.WriteLine(p.AlDia ? "AL DIA " + l.version : "SIGUE MAL"); return p.AlDia ? 0 : 3; }
         catch (Aviso e) { Console.WriteLine("AVISO: " + e.Message); return 1; }
     }
 }

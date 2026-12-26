@@ -19,7 +19,7 @@ Modpack para Minecraft 1.20.1 con Forge. Este programa lo instala y mantiene tus
 
 **No encuentra MegaWorld:** Pulsa **Cambiar launcher**. Con **Prism u otro** eliges tú la carpeta del juego, la que tiene dentro `mods`.
 
-**Pide una contraseña:** Es la del servidor y te la da quien te pasó el modpack. Sin ella también puedes instalar, pero no te saldrá el servidor.
+**Pide la clave del modpack:** Te la da quien te pasó el modpack. No es la de encender el servidor ni la tuya de `/login`. Sin ella también puedes instalar, pero no te saldrá el servidor.
 
 **¿Borra algo?** No toca tus mundos, controles ni los mods que hayas puesto tú. Los mods viejos se guardan en una carpeta aparte.
 
