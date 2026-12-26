@@ -1,0 +1,4 @@
+Arreglado: El juego se cerraba al entrar al Nether.
+Arreglado: Cierres peleando con mutantes y con Frostmaw.
+Arreglado: Tirones y paradas del servidor al explorar rápido.
+Al día: Minecraft Comes Alive, Carry On, Sophisticated Core, AzureLib y Moonlight.

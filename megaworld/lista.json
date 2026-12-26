@@ -1,0 +1,1312 @@
+{
+ "formato": 1,
+ "version": "3.1",
+ "minimo": "3.0",
+ "fecha": "2026-12-26",
+ "web": "",
+ "novedades": [
+  "Arreglado: El juego se cerraba al entrar al Nether.",
+  "Arreglado: Cierres peleando con mutantes y con Frostmaw.",
+  "Arreglado: Tirones y paradas del servidor al explorar rápido.",
+  "Al día: Minecraft Comes Alive, Carry On, Sophisticated Core, AzureLib y Moonlight."
+ ],
+ "programa": {
+  "version": 7,
+  "url": "archivos/MegaWorld-a1df0ee9435d7cbc.exe",
+  "sha256": "a1df0ee9435d7cbc9eadf5fac3ac1e578d45344dad74305a77f1e20b9f835839"
+ },
+ "anteriores": [
+  "AmbientSounds_FORGE_v6.4.0_mc1.20.1.jar",
+  "azurelib-neo-1.20.1-3.2.14.jar",
+  "carryon-forge-1.20.1-2.1.2.7.jar",
+  "minecraft-comes-alive-7.7.5+1.20.1-universal.jar",
+  "moonlight-1.20-2.16.39-forge.jar",
+  "sophisticatedcore-1.20.1-1.5.49.2538.jar"
+ ],
+ "conserva": [
+  "tlskincape"
+ ],
+ "instalar": {
+  "forge": "1.20.1-forge-47.4.32",
+  "libreria": "net/minecraftforge/forge/1.20.1-47.4.32",
+  "servidor": "MegaWorld",
+  "ipCifrada": {
+   "vueltas": 600000,
+   "sal": "i17dz5SjmWLsBVN9Igtl2g==",
+   "iv": "ttTrnCvXwD+kNp6Cl81ruQ==",
+   "datos": "+qtN2jzUc0YWnn32iREAFlUnO61cZrqix5EMFZGzPLOjZ1/P1yLtfDiV0/imKaIWA+spkEZad3Qk8dv87rwOGYRwFcIMlm1gb6oymbLDLkmfL3rT9ys5KzxdCYt9nNbG4eyANq0dte3aydl84ourHwPEO3SHmptPRsHWn3Qd1jJQYofcA0vwuVUNl7maLY99nZUTkkUm6bQhesP+C3mvFNEWX1F1S8mlHcbx3T4y1gIbWY5+OHeEaCT+EWAqDwZHS0Kkb4X1+HYVFepz3fNA/yiQLZrq0nUqViuNB4PV5tTV+9KfAs5N0XhNZCvDwUzhW4sfUmkgp6I2JktjsTT1vrTIEUtNbIORJvu7yFBLJ6e23PV0yebKbJ0ZNnK6cKXe6eVgkD/CFAOwflLHFXSq8xSMyIOrffrvLL2gRopqKsssETkHLcbuICfqZjAcAUbFLcxIDgR3hHSHhDs9L56JveCZ5ReGgtHWLqx2IJv1PORp7ovRi88Fj/fYYYnr/WnDKZPO7OZp0Ppi/zBz+6mQNPwN8DjTiXva/OPiAR/gass=",
+   "sello": "HZBVkjkN5E+uAsSVNVWRr47Az7cWlPFqXPpNUv07tGM="
+  },
+  "instalador": {
+   "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-installer.jar",
+   "sha256": "bb9c8b89d6ec14ada5b9c7bd46c9465f6cda655e6dac5a9dd4ebf0d53d0c88c3",
+   "tam": 8879649
+  },
+  "ajustes": {
+   "url": "archivos/ajustes-a53ed39614f1889f.zip",
+   "sha256": "a53ed39614f1889f9a94e76f3d9f4fc8946731d57c86fd7dedead8a955a6d14c",
+   "tam": 572481
+  },
+  "extras": [
+   {
+    "ruta": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+    "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+    "tam": 567666
+   },
+   {
+    "ruta": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+    "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+    "sha256": "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206",
+    "tam": 406863
+   }
+  ]
+ },
+ "mods": [
+  {
+   "id": "aether",
+   "nombre": "The Aether",
+   "archivo": "aether-1.20.1-1.5.2-neoforge.jar",
+   "tam": 39746073,
+   "sha256": "b6b586eb6fdc9ce4b3645cab43642ba87817c5deadef4d87ab884e4fe20ef282",
+   "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/2411kUqF/aether-1.20.1-1.5.2-neoforge.jar"
+  },
+  {
+   "id": "alexscaves",
+   "nombre": "Alex",
+   "archivo": "alexscaves-2.0.2.jar",
+   "tam": 74871657,
+   "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
+   "url": "https://cdn.modrinth.com/data/U6GY0xp0/versions/lC8HHXOF/alexscaves-2.0.2.jar"
+  },
+  {
+   "id": "alexsmobs",
+   "nombre": "Alex",
+   "archivo": "alexsmobs-1.22.9.jar",
+   "tam": 26350793,
+   "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+   "url": "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar"
+  },
+  {
+   "id": "ambientsounds",
+   "nombre": "AmbientSounds",
+   "archivo": "AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar",
+   "tam": 54517503,
+   "sha256": "2a02e4d8995bce70b76f8b99b9a142765c3872f4be3c4ad94dc30754b4f65c8b",
+   "opcional": true,
+   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/4sj0l48C/AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar"
+  },
+  {
+   "id": "amendments",
+   "nombre": "Amendments",
+   "archivo": "amendments-1.20-2.2.6.jar",
+   "tam": 1315525,
+   "sha256": "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917",
+   "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/nJORWvdh/amendments-1.20-2.2.6.jar"
+  },
+  {
+   "id": "appleskin",
+   "nombre": "AppleSkin",
+   "archivo": "appleskin-forge-mc1.20.1-2.5.1.jar",
+   "tam": 47428,
+   "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar"
+  },
+  {
+   "id": "aquaculture",
+   "nombre": "Aquaculture 2",
+   "archivo": "Aquaculture-1.20.1-2.5.7.jar",
+   "tam": 601839,
+   "sha256": "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f",
+   "url": "https://cdn.modrinth.com/data/Vl1uNAuy/versions/wNiFoROs/Aquaculture-1.20.1-2.5.7.jar"
+  },
+  {
+   "id": "aquamirae",
+   "nombre": "Aquamirae",
+   "archivo": "aquamirae-forge-1.20.1-6.4.0.jar",
+   "tam": 19073985,
+   "sha256": "1a9c845ba2e1fe0bbf321a66453e26e62bb6b528849be2f8281db9f17a0c7aca",
+   "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/A6aIqoJZ/aquamirae-forge-1.20.1-6.4.0.jar"
+  },
+  {
+   "id": "architectury",
+   "nombre": "Architectury",
+   "archivo": "architectury-9.2.14-forge.jar",
+   "tam": 580602,
+   "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+  },
+  {
+   "id": "ars_nouveau",
+   "nombre": "Ars Nouveau",
+   "archivo": "ars_nouveau-1.20.1-4.12.7-all.jar",
+   "tam": 12430237,
+   "sha256": "1f1debc282a0c379c1141f2840ea294eede6f6b544c589663f40bbe17b59a1af",
+   "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/Hw2aD01e/ars_nouveau-1.20.1-4.12.7-all.jar"
+  },
+  {
+   "id": "arsdelight",
+   "nombre": "Ars Nouveau",
+   "archivo": "arsdelight-1.2.3.jar",
+   "tam": 1227567,
+   "sha256": "2c99058ad07cce118724200eda4fe16db09027fcc825d8cc6523ce5c6b76f211",
+   "url": "https://cdn.modrinth.com/data/BwbT0OZE/versions/d55vsyeD/arsdelight-1.2.3.jar"
+  },
+  {
+   "id": "artifacts",
+   "nombre": "Artifacts",
+   "archivo": "artifacts-forge-9.5.20.jar",
+   "tam": 850972,
+   "sha256": "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4",
+   "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/wvGxoBog/artifacts-forge-9.5.20.jar"
+  },
+  {
+   "id": "attributefix",
+   "nombre": "AttributeFix",
+   "archivo": "AttributeFix-Forge-1.20.1-21.0.5.jar",
+   "tam": 19499,
+   "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11",
+   "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/ihWybkI9/AttributeFix-Forge-1.20.1-21.0.5.jar"
+  },
+  {
+   "id": "azurelib",
+   "nombre": "AzureLib",
+   "archivo": "azurelib-neo-1.20.1-3.2.16.jar",
+   "tam": 1632983,
+   "sha256": "5cf0f7267ba74a7452bccff14b43a61ab3c1ee3efc03ce124f89379fc826b43f",
+   "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/e4ZiVdR5/azurelib-neo-1.20.1-3.2.16.jar"
+  },
+  {
+   "id": "biomesoplenty",
+   "nombre": "Biomes O",
+   "archivo": "BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+   "tam": 22381010,
+   "sha256": "84bbfe8fa25a453dae3a8e6c46e8e129f48f7d9df58e33bb7f3d28b90f591b3f",
+   "url": "https://cdn.modrinth.com/data/HXF82T3G/versions/jxUqRzSD/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar"
+  },
+  {
+   "id": "born_in_chaos_v1",
+   "nombre": "Born in Chaos",
+   "archivo": "born_in_chaos_Forge1.20.1_1.7.5.jar",
+   "tam": 11839865,
+   "sha256": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d",
+   "url": "https://cdn.modrinth.com/data/1kcHy4de/versions/8wmEhUSt/born_in_chaos_%5BForge%5D1.20.1_1.7.5.jar"
+  },
+  {
+   "id": "carryon",
+   "nombre": "Carry On",
+   "archivo": "carryon-forge-1.20.1-2.1.6.jar",
+   "tam": 554941,
+   "sha256": "ab3a34cd004a79315022228c76b9fa748b3de71658243d39599724f580f3443d",
+   "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/ZB4PFIjQ/carryon-forge-1.20.1-2.1.6.jar"
+  },
+  {
+   "id": "chisel",
+   "nombre": "Chisel Reborn",
+   "archivo": "chisel-forge-2.0.0+mc1.20.1.jar",
+   "tam": 8265809,
+   "sha256": "f6ebb48de0a954349a5f0d607f7955e898a87dae45fb7cf71878f4bac56653c1",
+   "url": "https://cdn.modrinth.com/data/4KWv7wbN/versions/7TXJbdEY/chisel-forge-2.0.0%2Bmc1.20.1.jar"
+  },
+  {
+   "id": "citadel",
+   "nombre": "Citadel",
+   "archivo": "citadel-2.6.3-1.20.1.jar",
+   "tam": 3185275,
+   "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+   "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar"
+  },
+  {
+   "id": "cloth_config",
+   "nombre": "Cloth Config v10 API",
+   "archivo": "cloth-config-11.1.165-forge.jar",
+   "tam": 1182234,
+   "sha256": "fa3ffb5129951f8ad5066fe3f2a9003b491e2f82c5aae2094045f4b65421c4fc",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/XDxq18VI/cloth-config-11.1.165-forge.jar"
+  },
+  {
+   "id": "clumps",
+   "nombre": "Clumps",
+   "archivo": "Clumps-forge-1.20.1-12.0.0.4.jar",
+   "tam": 20300,
+   "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar"
+  },
+  {
+   "id": "comforts",
+   "nombre": "Comforts",
+   "archivo": "comforts-forge-6.4.0+1.20.1.jar",
+   "tam": 382083,
+   "sha256": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c",
+   "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/gBDsc134/comforts-forge-6.4.0%2B1.20.1.jar"
+  },
+  {
+   "id": "controlling",
+   "nombre": "Controlling",
+   "archivo": "Controlling-forge-1.20.1-12.0.2.jar",
+   "tam": 115280,
+   "sha256": "cff8c3426a77f9e7412262b6d79e423979eff3831e010b3b1ea9677e1ecd74cd",
+   "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/LH6Bi6Am/Controlling-forge-1.20.1-12.0.2.jar"
+  },
+  {
+   "id": "corgilib",
+   "nombre": "CorgiLib",
+   "archivo": "Corgilib-Forge-1.20.1-4.0.3.6.jar",
+   "tam": 318788,
+   "sha256": "6f337ceae789bd31f39c0c4e1bfa1bc094dbfcc2d8e4eee3c8b6f50750891298",
+   "url": "https://cdn.modrinth.com/data/ziOp6EO8/versions/OtJzHtsl/Corgilib-Forge-1.20.1-4.0.3.6.jar"
+  },
+  {
+   "id": "creativecore",
+   "nombre": "CreativeCore",
+   "archivo": "CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+   "tam": 1145058,
+   "sha256": "56c7f51b93a235aa3c3c960ac524dd6a86f268a72f04d9bb56cd232e3aecf13c",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/9rOgHPOe/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar"
+  },
+  {
+   "id": "croptopia",
+   "nombre": "Croptopia",
+   "archivo": "Croptopia-1.20.1-FORGE-4.0.1.jar",
+   "tam": 2155802,
+   "sha256": "bbd35cbdbe8b9d20a70ab79a42781a82f19f51de068861c431879becbce66d28",
+   "url": "https://edge.forgecdn.net/files/8066/550/Croptopia-1.20.1-FORGE-4.0.1.jar"
+  },
+  {
+   "id": "cryonicconfig",
+   "nombre": "Cryonic Config",
+   "archivo": "cryonicconfig-forge-1.0.0+mc1.20.1.jar",
+   "tam": 133781,
+   "sha256": "51ffc8832eec0fce716ecab9cd148ca7408b63963a1728b06df45d8cfb2eb04a",
+   "url": "https://cdn.modrinth.com/data/oEhQIkOs/versions/QWk3wFbj/cryonicconfig-forge-1.0.0%2Bmc1.20.1.jar"
+  },
+  {
+   "id": "culturaldelights",
+   "nombre": "Cultural Delights",
+   "archivo": "culturaldelights-0.16.7.jar",
+   "tam": 267386,
+   "sha256": "b4c587bf5ce53ff6381b7e36b653fab91380b3eb3bcf7bec9c295755433362a3",
+   "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/mO8IB07o/culturaldelights-0.16.7.jar"
+  },
+  {
+   "id": "curios",
+   "nombre": "Curios API",
+   "archivo": "curios-forge-5.14.1+1.20.1.jar",
+   "tam": 398066,
+   "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+   "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+  },
+  {
+   "id": "cyclopscore",
+   "nombre": "Cyclops Core",
+   "archivo": "CyclopsCore-1.20.1-1.22.5.jar",
+   "tam": 924124,
+   "sha256": "bce9d8db0e5ffbce92e489b17f988c981dc79edad40c426453dce6378b498895",
+   "url": "https://cdn.modrinth.com/data/Z9DM0LJ4/versions/YapwTrss/CyclopsCore-1.20.1-1.22.5.jar"
+  },
+  {
+   "id": "dataanchor",
+   "nombre": "Data Anchor",
+   "archivo": "Data_Anchor-forge-1.20.1-1.0.0.24.jar",
+   "tam": 117737,
+   "sha256": "0f9b60913d7f06c907d8d3cf1de433285c79eb195aaf90d63d145e0fb4387bcd",
+   "url": "https://cdn.modrinth.com/data/z2XEADmE/versions/UPPnQC1K/Data_Anchor-forge-1.20.1-1.0.0.24.jar"
+  },
+  {
+   "id": "deep_aether",
+   "nombre": "Deep Aether",
+   "archivo": "deep_aether-1.20.1-1.1.7.jar",
+   "tam": 40503987,
+   "sha256": "ab6bce474afa41edb53299d6ccbba6af22b881b7a7eab4988124ba6b6eff7feb",
+   "url": "https://cdn.modrinth.com/data/gcHIih5B/versions/IE1ZMRN3/deep_aether-1.20.1-1.1.7.jar"
+  },
+  {
+   "id": "deeperdarker",
+   "nombre": "Deeper and Darker",
+   "archivo": "deeperdarker-forge-1.20.1-1.3.3.jar",
+   "tam": 17844266,
+   "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455",
+   "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/e2oirgc2/deeperdarker-forge-1.20.1-1.3.3.jar"
+  },
+  {
+   "id": "delightful",
+   "nombre": "Delightful",
+   "archivo": "Delightful-1.20.1-3.8.1.jar",
+   "tam": 1774007,
+   "sha256": "b4cc8808db58ab96440d79a509d72c52a71cc97450d8437d8072d32a278994f4",
+   "url": "https://cdn.modrinth.com/data/JtSnhtNJ/versions/HbEQIqIu/Delightful-1.20.1-3.8.1.jar"
+  },
+  {
+   "id": "dungeonnowloading",
+   "nombre": "Dungeon Now Loading",
+   "archivo": "Dungeon Now Loading-forge-1.20.1-2.2.jar",
+   "tam": 85065508,
+   "sha256": "287b6ddbf4eceac67607114ee03b4bc08f7c355dfe7d1c2193f6ae884ec0c2f3",
+   "url": "https://cdn.modrinth.com/data/vZoqTqwv/versions/ejP7ljqP/Dungeon%20Now%20Loading-forge-1.20.1-2.2.jar"
+  },
+  {
+   "id": "",
+   "nombre": "dungeons-and-taverns",
+   "archivo": "dungeons-and-taverns-3.0.3.f.jar",
+   "tam": 13161907,
+   "sha256": "251b531ff2882c61a4c2eba3bd7b1683aa22b6c2d459e27bfde04a2948c99e1e",
+   "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/ojHpWOrz/dungeons-and-taverns-3.0.3.f.jar"
+  },
+  {
+   "id": "dungeons_enhanced",
+   "nombre": "Dungeons Enhanced",
+   "archivo": "dungeons_enhanced-1.20.1-5.4.3.jar",
+   "tam": 1421681,
+   "sha256": "caf6a694cf338d77b71208dcdd4e234e5b87594123a55bfb4f4e0122ae61b9c3",
+   "url": "https://cdn.modrinth.com/data/3IAJcJXa/versions/9SSVYA1L/dungeons_enhanced-1.20.1-5.4.3.jar"
+  },
+  {
+   "id": "dungeons_arise",
+   "nombre": "When Dungeons Arise",
+   "archivo": "DungeonsArise-1.20.x-2.1.58-release.jar",
+   "tam": 8762342,
+   "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+   "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar"
+  },
+  {
+   "id": "embeddium",
+   "nombre": "Embeddium",
+   "archivo": "embeddium-0.3.31+mc1.20.1.jar",
+   "tam": 1320675,
+   "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+   "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+  },
+  {
+   "id": "endrem",
+   "nombre": "End Remastered",
+   "archivo": "endrem_forge-5.3.3-R-1.20.1.jar",
+   "tam": 889634,
+   "sha256": "19295ca4a798f2e813f359fa376f586bc57fadacd78b7e32440257f9f8bf2557",
+   "url": "https://cdn.modrinth.com/data/ZJTGwAND/versions/SQS2aSUl/endrem_forge-5.3.3-R-1.20.1.jar"
+  },
+  {
+   "id": "enhancedcelestials",
+   "nombre": "Enhanced Celestials",
+   "archivo": "Enhanced-Celestials-forge-1.20.1-5.0.3.3.jar",
+   "tam": 1638200,
+   "sha256": "12394f75ccf607c12536c7a669d58c5a0fdf0c1d56cda16b6c14336060ed0504",
+   "url": "https://cdn.modrinth.com/data/2rL16t1O/versions/FU1k4KeY/Enhanced-Celestials-forge-1.20.1-5.0.3.3.jar"
+  },
+  {
+   "id": "enhancedvisuals",
+   "nombre": "EnhancedVisuals",
+   "archivo": "EnhancedVisuals_FORGE_v1.8.36_mc1.20.1.jar",
+   "tam": 4735809,
+   "sha256": "d6163451a199458483d361cf106c7681b140c5b955b32ff92c276eeb03ed580e",
+   "opcional": true,
+   "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/F2I0Dyaq/EnhancedVisuals_FORGE_v1.8.36_mc1.20.1.jar"
+  },
+  {
+   "id": "entityculling",
+   "nombre": "EntityCulling",
+   "archivo": "entityculling-forge-1.12.3-mc1.20.1.jar",
+   "tam": 1532642,
+   "sha256": "6e2e5bee12bca8295cfbe944dded983ce8f328125f28714b116c51ad309f428d",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar"
+  },
+  {
+   "id": "epherolib",
+   "nombre": "BOZOID",
+   "archivo": "EpheroLib-1.20.1-FORGE-1.2.0.jar",
+   "tam": 745878,
+   "sha256": "c6d5ef0e18bb9f3a0ea31b21a12877adb5918a33abe946630c4d8156dd1ead60",
+   "url": "https://cdn.modrinth.com/data/DIIgdJzf/versions/vZWRmjl2/EpheroLib-1.20.1-FORGE-1.2.0.jar"
+  },
+  {
+   "id": "epicfight",
+   "nombre": "Epic Fight",
+   "archivo": "epic-fight-20.15.4-mc1.20.1-forge.jar",
+   "tam": 8325323,
+   "sha256": "9454caaa779da45ffba8aca621544945529095362619fa3cd2b1de749751f085",
+   "url": "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/Q1oFhTCF/epic-fight-20.15.4-mc1.20.1-forge.jar"
+  },
+  {
+   "id": "evilcraft",
+   "nombre": "EvilCraft",
+   "archivo": "EvilCraft-1.20.1-1.3.7.jar",
+   "tam": 2774907,
+   "sha256": "dd1b8a598fa87979fa9848a8a27e0003ec2b05ec6e38f5d1bdb25f1b30dd6867",
+   "url": "https://cdn.modrinth.com/data/3ANq2btA/versions/QMg0FP8l/EvilCraft-1.20.1-1.3.7.jar"
+  },
+  {
+   "id": "explorerscompass",
+   "nombre": "Explorer",
+   "archivo": "ExplorersCompass-1.20.1-1.4.0-forge.jar",
+   "tam": 174387,
+   "sha256": "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c",
+   "url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/7ZdJbCOx/ExplorersCompass-1.20.1-1.4.0-forge.jar"
+  },
+  {
+   "id": "exposure",
+   "nombre": "Exposure",
+   "archivo": "exposure-forge-1.20.1-1.9.24.jar",
+   "tam": 2249680,
+   "sha256": "0cdead21f9a70517ada89eb4cdcdd25d96ce7666afadf45b84e8180109a556a3",
+   "url": "https://cdn.modrinth.com/data/hB899VmG/versions/vPrmURi1/exposure-forge-1.20.1-1.9.24.jar"
+  },
+  {
+   "id": "farmersdelight",
+   "nombre": "Farmer",
+   "archivo": "FarmersDelight-1.20.1-1.3.4.jar",
+   "tam": 3311051,
+   "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar"
+  },
+  {
+   "id": "ferritecore",
+   "nombre": "Ferrite Core",
+   "archivo": "ferritecore-6.0.1-forge.jar",
+   "tam": 123034,
+   "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+  },
+  {
+   "id": "ctov",
+   "nombre": "ChoiceTheorem",
+   "archivo": "forgectov-3.4.14.jar",
+   "tam": 6772753,
+   "sha256": "c4b0326efa655b180cc2b9d87994ca639ee4415debbf45788f665e9f4f864d3c",
+   "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/o7mg6MeV/%5Bforge%5Dctov-3.4.14.jar"
+  },
+  {
+   "id": "fossil",
+   "nombre": "Fossils and Archeology: Revival",
+   "archivo": "fossil-forge-1.20.1-9.3.4.0.jar",
+   "tam": 29642542,
+   "sha256": "e880ec182c1609ee85d56fc90df8017c75d095c4e2befab6581290a22f62ca03",
+   "url": "https://cdn.modrinth.com/data/IJY7IqPP/versions/ChiOT0xS/fossil-forge-1.20.1-9.3.4.0.jar"
+  },
+  {
+   "id": "framework",
+   "nombre": "Framework",
+   "archivo": "framework-forge-1.20.1-0.8.0.jar",
+   "tam": 383868,
+   "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0",
+   "url": "https://edge.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar"
+  },
+  {
+   "id": "friendsandfoes",
+   "nombre": "Friends&Foes",
+   "archivo": "friendsandfoes-forge-5.0.9+mc1.20.1.jar",
+   "tam": 5492912,
+   "sha256": "34a1e055c9ad5c34fabf8d6fe1dccd6aaf792413acdeceaf2f9d19d9005f217e",
+   "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/DL6kOjBS/friendsandfoes-forge-5.0.9%2Bmc1.20.1.jar"
+  },
+  {
+   "id": "geckolib",
+   "nombre": "GeckoLib 4",
+   "archivo": "geckolib-forge-1.20.1-4.8.6.jar",
+   "tam": 1045192,
+   "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+  },
+  {
+   "id": "glitchcore",
+   "nombre": "GlitchCore",
+   "archivo": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+   "tam": 87551,
+   "sha256": "dedd857b1ee356f002471ec97a2174c7d193d6d1aede60782d0bbe2c241b2a7f",
+   "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/pYPZ5MNI/GlitchCore-forge-1.20.1-0.0.1.1.jar"
+  },
+  {
+   "id": "gravestone",
+   "nombre": "Gravestone Mod",
+   "archivo": "gravestone-forge-1.20.1-1.0.35.jar",
+   "tam": 317181,
+   "sha256": "af6de8692229f07d203e118241f31c1dc4d03f8e3b44cacd155d76b449896387",
+   "url": "https://cdn.modrinth.com/data/RYtXKJPr/versions/q9kZE5Xo/gravestone-forge-1.20.1-1.0.35.jar"
+  },
+  {
+   "id": "hammers",
+   "nombre": "Hammers 3x3!",
+   "archivo": "hammers-2.2-1.20.1-forge.jar",
+   "tam": 519396,
+   "sha256": "98f85b9cec15a654248fca306fb8e18c75489bef20e8bcb6ed2f9cff214f137b",
+   "url": "https://cdn.modrinth.com/data/TdHBYVwb/versions/K0a8dV5P/hammers-2.2-1.20.1-forge.jar"
+  },
+  {
+   "id": "hapi",
+   "nombre": "Hybrid API",
+   "archivo": "hapi-forge-1.20.1-1.2.1.jar",
+   "tam": 1442616,
+   "sha256": "d02816c1a07967d36394922021e1a1cc66dd2e4e95b5801c2e2206ca6f40cae5",
+   "url": "https://cdn.modrinth.com/data/yv9f5EAG/versions/TgghJ7qM/hapi-forge-1.20.1-1.2.1.jar"
+  },
+  {
+   "id": "hybrid_aquatic",
+   "nombre": "Hybrid Aquatic",
+   "archivo": "hybrid_aquatic-forge-1.20.1-1.7.5.jar",
+   "tam": 6824578,
+   "sha256": "c2bdbde4cd6e3f4705b46aa28cd14312cbb4922d84dce01ca69e8a401335dfa4",
+   "url": "https://cdn.modrinth.com/data/HH4FjUqN/versions/E0Lnb2d7/hybrid_aquatic-forge-1.20.1-1.7.5.jar"
+  },
+  {
+   "id": "iceandfire",
+   "nombre": "Ice And Fire Community Edition",
+   "archivo": "IceAndFireCE-1.20.1-forge-1.3.3.jar",
+   "tam": 27064342,
+   "sha256": "824be11931e71f8235b9187099d6f292879f5a745633bd3bbfc8a584b19ead92",
+   "url": "https://edge.forgecdn.net/files/10404/664/IceAndFireCE-1.20.1-forge-1.3.3.jar"
+  },
+  {
+   "id": "iceberg",
+   "nombre": "Iceberg",
+   "archivo": "Iceberg-1.20.1-forge-1.1.25.jar",
+   "tam": 134551,
+   "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3",
+   "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/BQ8rJPXV/Iceberg-1.20.1-forge-1.1.25.jar"
+  },
+  {
+   "id": "illagerinvasion",
+   "nombre": "Illager Invasion",
+   "archivo": "IllagerInvasion-v8.0.7-1.20.1-Forge.jar",
+   "tam": 2341695,
+   "sha256": "790d52067b30e85ff0dcc4131cf709f9f45c619bdc6b6ff11ed8ac4e3f61acda",
+   "url": "https://cdn.modrinth.com/data/jSV9w0J5/versions/h3xEIiW8/IllagerInvasion-v8.0.7-1.20.1-Forge.jar"
+  },
+  {
+   "id": "immediatelyfast",
+   "nombre": "ImmediatelyFast",
+   "archivo": "ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
+   "tam": 532088,
+   "sha256": "fdf5728ac785c12e4dd7bf1c7b5be133ff6228674fe9ca56f5b445b775f75cc1",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/6XSg01MA/ImmediatelyFast-Forge-1.5.6%2B1.20.4.jar"
+  },
+  {
+   "id": "immersive_aircraft",
+   "nombre": "Immersive Aircraft",
+   "archivo": "immersive_aircraft-1.5.0+1.20.1-forge.jar",
+   "tam": 2441036,
+   "sha256": "7e00754f893d910f301134e0cada37dde0be36c8df15ebf98a5b6512fa664077",
+   "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/aDUlOdzA/immersive_aircraft-1.5.0%2B1.20.1-forge.jar"
+  },
+  {
+   "id": "infernalmobs",
+   "nombre": "Infernal Mobs",
+   "archivo": "infernalmobs-1.20.1.12.jar",
+   "tam": 141665,
+   "sha256": "cf5fe0e45594e86e00a6519642b4d6f7a0298f97e21a193b760a0ea441e77742",
+   "url": "https://edge.forgecdn.net/files/9635/559/infernalmobs-1.20.1.12.jar"
+  },
+  {
+   "id": "itemphysiclite",
+   "nombre": "ItemPhysicLite",
+   "archivo": "ItemPhysicLite_FORGE_v1.6.13_mc1.20.1.jar",
+   "tam": 21294,
+   "sha256": "f30d7bdc9410bb1b38b5e18e7c3051e0df8b8f883932f49d0b9aa23a146ac1fa",
+   "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/frnHNN8n/ItemPhysicLite_FORGE_v1.6.13_mc1.20.1.jar"
+  },
+  {
+   "id": "jade",
+   "nombre": "Jade",
+   "archivo": "Jade-1.20.1-Forge-11.13.4.jar",
+   "tam": 553523,
+   "sha256": "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3",
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Fsg63VLw/Jade-1.20.1-Forge-11.13.4.jar"
+  },
+  {
+   "id": "jei",
+   "nombre": "Just Enough Items",
+   "archivo": "jei-1.20.1-forge-15.75.0.244.jar",
+   "tam": 6629966,
+   "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+  },
+  {
+   "id": "jupiter",
+   "nombre": "Jupiter",
+   "archivo": "jupiter-2.3.7-1.20.1-forge.jar",
+   "tam": 280116,
+   "sha256": "1c2442a90a0228d76518bece4484241e3d2c79e50eb4435afe5e7fc0fbcaac3d",
+   "url": "https://cdn.modrinth.com/data/XbiLGMMU/versions/m0j5CMqc/jupiter-2.3.7-1.20.1-forge.jar"
+  },
+  {
+   "id": "jeg",
+   "nombre": "Just Enough Guns",
+   "archivo": "JustEnoughGuns-0.14.5-1.20.1.jar",
+   "tam": 10315504,
+   "sha256": "eee06ee8d93756235f6a888d7a0b8e176b76cd7e209a154e27899359138f9908",
+   "url": "https://cdn.modrinth.com/data/n1EbSfq3/versions/IPnQUKQX/JustEnoughGuns-0.14.5-1.20.1.jar"
+  },
+  {
+   "id": "kaleidoscope_cookery",
+   "nombre": "Kaleidoscope Cookery",
+   "archivo": "kaleidoscopecookery-1.7.0-forge+mc1.20.1.jar",
+   "tam": 3809464,
+   "sha256": "18748b04e951ba42b6850716c16e315d4cc8b33a6f7b76e3d9f1c27b74fdd8c9",
+   "url": "https://cdn.modrinth.com/data/v17FatAc/versions/Jtm73Mqn/kaleidoscopecookery-1.7.0-forge%2Bmc1.20.1.jar"
+  },
+  {
+   "id": "",
+   "nombre": "kotlinforforge",
+   "archivo": "kotlinforforge-4.13.0-all.jar",
+   "tam": 8131545,
+   "sha256": "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e",
+   "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/mgARHmaN/kotlinforforge-4.13.0-all.jar"
+  },
+  {
+   "id": "cataclysm",
+   "nombre": "cataclysm",
+   "archivo": "L_Enders_Cataclysm-3.31.jar",
+   "tam": 73916104,
+   "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+   "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar"
+  },
+  {
+   "id": "legendarytooltips",
+   "nombre": "Legendary Tooltips",
+   "archivo": "LegendaryTooltips-1.20.1-forge-1.4.5.jar",
+   "tam": 55258,
+   "sha256": "15521ab414b92f60e75bdd49724eb65bb6aa8b3d6f72c157cc261011d58d625e",
+   "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/JhxD2e6J/LegendaryTooltips-1.20.1-forge-1.4.5.jar"
+  },
+  {
+   "id": "doapi",
+   "nombre": "[Let",
+   "archivo": "letsdo-API-forge-1.2.15-forge.jar",
+   "tam": 1440591,
+   "sha256": "d08b99df112cfffb46e289635c79d4ac8397223320abd6469b47e202e23fa28c",
+   "url": "https://cdn.modrinth.com/data/4XJZeZbM/versions/uEaTMht9/letsdo-API-forge-1.2.15-forge.jar"
+  },
+  {
+   "id": "bakery",
+   "nombre": "[Let",
+   "archivo": "letsdo-bakery-forge-1.1.15.jar",
+   "tam": 1539376,
+   "sha256": "a20f1b1cba05c2cf9f12b28fa28649af417fb9a4b330641236bb1b71c63b0e09",
+   "url": "https://cdn.modrinth.com/data/WFwYiVoG/versions/Jo8EwiDR/letsdo-bakery-forge-1.1.15.jar"
+  },
+  {
+   "id": "brewery",
+   "nombre": "[Let",
+   "archivo": "letsdo-brewery-forge-1.1.9.jar",
+   "tam": 2228646,
+   "sha256": "f889cf1258b6365873b83fb3e533e9a58da4ee381377e55d58f13a4b3cfb4840",
+   "url": "https://cdn.modrinth.com/data/cV5LQXKx/versions/vqYszE4F/letsdo-brewery-forge-1.1.9.jar"
+  },
+  {
+   "id": "candlelight",
+   "nombre": "[Let",
+   "archivo": "letsdo-candlelight-forge-1.2.13.jar",
+   "tam": 2618138,
+   "sha256": "9cb6e8f5b03e2d11759a7d6da9ebd4368fcc162596bead916af668760e90b80b",
+   "url": "https://cdn.modrinth.com/data/mPND0Adp/versions/ImuP9F4N/letsdo-candlelight-forge-1.2.13.jar"
+  },
+  {
+   "id": "meadow",
+   "nombre": "[Let",
+   "archivo": "letsdo-meadow-forge-1.3.25.jar",
+   "tam": 2676511,
+   "sha256": "e96a241cc2b991d158bedb6e9239ce77656a9858c76345c7dc7b6eadeaa6ddcf",
+   "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/phZQOZzG/letsdo-meadow-forge-1.3.25.jar"
+  },
+  {
+   "id": "vinery",
+   "nombre": "[Let",
+   "archivo": "letsdo-vinery-forge-1.4.41.jar",
+   "tam": 2041283,
+   "sha256": "5d7e11f6e2218562ce75d60788fdcfc9ccf59e4532757c18bf37759d5fc739ee",
+   "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/2I4cH49O/letsdo-vinery-forge-1.4.41.jar"
+  },
+  {
+   "id": "lionfishapi",
+   "nombre": "LionfishAPI",
+   "archivo": "lionfishapi-3.0.jar",
+   "tam": 101931,
+   "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+   "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar"
+  },
+  {
+   "id": "lithostitched",
+   "nombre": "Lithostitched",
+   "archivo": "lithostitched-forge-1.20.1-1.4.12.jar",
+   "tam": 480788,
+   "sha256": "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc",
+   "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar"
+  },
+  {
+   "id": "mcwbridges",
+   "nombre": "Macaw",
+   "archivo": "mcw-bridges-3.1.2-mc1.20.1forge.jar",
+   "tam": 693579,
+   "sha256": "95c5aae4e82758d5c0ca2ba61c4cf72e9240e53f68befe8104c68fa9f9b19eed",
+   "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/KImk0Oo1/mcw-bridges-3.1.2-mc1.20.1forge.jar"
+  },
+  {
+   "id": "mcwdoors",
+   "nombre": "Macaw",
+   "archivo": "mcw-doors-1.1.5-mc1.20.1forge.jar",
+   "tam": 1246753,
+   "sha256": "e975bdd5ed1d680e37fb2a6cda4f4eb5c42a837fa24b0cddabe7688df42c10af",
+   "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/n8BlIUm3/mcw-doors-1.1.5-mc1.20.1forge.jar"
+  },
+  {
+   "id": "mcwfurnitures",
+   "nombre": "Macaw",
+   "archivo": "mcw-furniture-3.4.1-mc1.20.1forge.jar",
+   "tam": 2174615,
+   "sha256": "9f068315ac5ae7c4b76a6ac0679cde9be59d5cbf37488a477f13b95fe1cbc37d",
+   "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/mvGf4LNK/mcw-furniture-3.4.1-mc1.20.1forge.jar"
+  },
+  {
+   "id": "mcwlights",
+   "nombre": "Macaw",
+   "archivo": "mcw-lights-1.1.5-mc1.20.1forge.jar",
+   "tam": 547779,
+   "sha256": "174437555ff8b3938b5af8fa3f6efcc528fc101e90e35b89570323e4a3726f0a",
+   "url": "https://cdn.modrinth.com/data/w4an97C2/versions/H1a9Tx4h/mcw-lights-1.1.5-mc1.20.1forge.jar"
+  },
+  {
+   "id": "mcwfences",
+   "nombre": "Macaw",
+   "archivo": "mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+   "tam": 708634,
+   "sha256": "10deb617769e9674a767a3991af4c46afd081b5de42cee326f71ef2700a14313",
+   "url": "https://cdn.modrinth.com/data/GmwLse2I/versions/HnyfcyJ9/mcw-mcwfences-1.2.1-mc1.20.1forge.jar"
+  },
+  {
+   "id": "mcwwindows",
+   "nombre": "Macaw",
+   "archivo": "mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+   "tam": 1320692,
+   "sha256": "7674d829d5a38d91ca68061e087fded92e976e3e461edcf75117e37a257e8f10",
+   "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/SSIlzrPf/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar"
+  },
+  {
+   "id": "mcwroofs",
+   "nombre": "Macaw",
+   "archivo": "mcw-roofs-2.3.2-mc1.20.1forge.jar",
+   "tam": 1864023,
+   "sha256": "3554317ad8d082a3d9fb5d8b387f5206e545323b4387ed1b93b7b3bf889def3f",
+   "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/31e80GhE/mcw-roofs-2.3.2-mc1.20.1forge.jar"
+  },
+  {
+   "id": "mwarreglos",
+   "nombre": "MegaWorld: Arreglos",
+   "archivo": "megaworld-arreglos-1.0.0.jar",
+   "tam": 16073,
+   "sha256": "66df8f59450265d5517d2ff893e52fb823475543c80a5f53ff2ff2ce010a01a1",
+   "url": "archivos/66df8f59450265d5.jar"
+  },
+  {
+   "id": "",
+   "nombre": "megaworld-iaf-epicfight-fix",
+   "archivo": "megaworld-iaf-epicfight-fix-1.0.jar",
+   "tam": 531,
+   "sha256": "39476fb736e3764272eae9ad3193d92a2e880c36b2c20ac45fb926e7dc7869bd",
+   "url": "archivos/39476fb736e37642.jar"
+  },
+  {
+   "id": "mezz_config",
+   "nombre": "MezzConfig",
+   "archivo": "mezz_config-1.20.1-forge-0.7.5.jar",
+   "tam": 386918,
+   "sha256": "fdeb0dee7e6d1da3041de64a65f0856aaeaf66e50dce277b7cc10f258753349c",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/dZht77ga/mezz_config-1.20.1-forge-0.7.5.jar"
+  },
+  {
+   "id": "mca",
+   "nombre": "Minecraft Comes Alive",
+   "archivo": "minecraft-comes-alive-7.7.7+1.20.1-universal.jar",
+   "tam": 13405146,
+   "sha256": "e6277b9a91a06ec59b7a09d9e8697b6a32ccc77736e7cf1adeb50dc5941e1127",
+   "url": "https://cdn.modrinth.com/data/1W98a849/versions/lbkwtENH/minecraft-comes-alive-7.7.7%2B1.20.1-universal.jar"
+  },
+  {
+   "id": "modernfix",
+   "nombre": "ModernFix",
+   "archivo": "modernfix-forge-5.28.14+mc1.20.1.jar",
+   "tam": 1060906,
+   "sha256": "7da1023295ee6af2c292449a1c63bd216e9e43f91986e161baf7abd7cf3f0ec8",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/LIS9Aj7N/modernfix-forge-5.28.14%2Bmc1.20.1.jar"
+  },
+  {
+   "id": "moonlight",
+   "nombre": "Moonlight Library",
+   "archivo": "moonlight-1.20-2.16.40-forge.jar",
+   "tam": 1426982,
+   "sha256": "c93d5e674af2bbe32192b8ea7c2d086a187dbce8c3cb30f78499ee19c51edcb4",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/1564o9VP/moonlight-1.20-2.16.40-forge.jar"
+  },
+  {
+   "id": "morehitboxes",
+   "nombre": "morehitboxes",
+   "archivo": "morehitboxes-forge-1.20.1-1.10.1.jar",
+   "tam": 298914,
+   "sha256": "f3c42956b6da4ff2f950fd900265587f20ab98bc49aeb8dec2e58b6fcd972edd",
+   "url": "https://cdn.modrinth.com/data/BOVAW87Z/versions/hgLz0y1W/morehitboxes-forge-1.20.1-1.10.1.jar"
+  },
+  {
+   "id": "mousetweaks",
+   "nombre": "Mouse Tweaks",
+   "archivo": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "tam": 76237,
+   "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+  },
+  {
+   "id": "mowziesmobs",
+   "nombre": "Mowzie",
+   "archivo": "mowziesmobs-1.8.2.jar",
+   "tam": 36033850,
+   "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+   "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar"
+  },
+  {
+   "id": "mutantmonsters",
+   "nombre": "Mutant Monsters",
+   "archivo": "MutantMonsters-v8.0.8-1.20.1-Forge.jar",
+   "tam": 1335037,
+   "sha256": "9a1835dd388a04c37acb1384e7c39650804103b3dd9d4b3910fd49022d18a4bf",
+   "url": "https://cdn.modrinth.com/data/derP0ten/versions/CUgYzMnF/MutantMonsters-v8.0.8-1.20.1-Forge.jar"
+  },
+  {
+   "id": "mutantmore",
+   "nombre": "Mutant More",
+   "archivo": "mutantmore-1.20.1-early_access-2.0.0.jar",
+   "tam": 18499136,
+   "sha256": "8cc7dc53ce0b7f5a0290a96e4cce210accc1f479a8c5ccbd8ae21fbfa8cb1f31",
+   "url": "https://cdn.modrinth.com/data/GmuH0lCA/versions/q5tycNWL/mutantmore-1.20.1-early_access-2.0.0.jar"
+  },
+  {
+   "id": "naturescompass",
+   "nombre": "Nature",
+   "archivo": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+   "tam": 227495,
+   "sha256": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197",
+   "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/eRSDvCjN/NaturesCompass-1.20.1-1.12.0-forge.jar"
+  },
+  {
+   "id": "obscure_api",
+   "nombre": "Obscure API",
+   "archivo": "obscure_api-18.jar",
+   "tam": 1128392,
+   "sha256": "14f099e9b8c1cae0c98b5ccb792d5eaf56b71c456cf2c2d59de3c175be3e3b7e",
+   "url": "https://cdn.modrinth.com/data/fU7jbFHc/versions/7sZmDObM/obscure_api-18.jar"
+  },
+  {
+   "id": "oculus",
+   "nombre": "Oculus",
+   "archivo": "oculus-mc1.20.1-1.8.0.jar",
+   "tam": 2851119,
+   "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+   "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
+  },
+  {
+   "id": "ohthetreesyoullgrow",
+   "nombre": "Oh The Trees You",
+   "archivo": "Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.4.jar",
+   "tam": 181357,
+   "sha256": "f44112ed556dcde6fd01cb7f4ae8fa518e4ff167ba3554465410198dbcd27188",
+   "url": "https://cdn.modrinth.com/data/g8NOG5OR/versions/rs8XaUUr/Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.4.jar"
+  },
+  {
+   "id": "particular",
+   "nombre": "Particular Reforged",
+   "archivo": "particular-1.20.1-Forge-1.6.3.jar",
+   "tam": 578087,
+   "sha256": "0f18bd51c0ccbce9d2166197b5fc678ce8d2560e5b5eac05e091ccf540123554",
+   "url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/XTBocBSI/particular-1.20.1-Forge-1.6.3.jar"
+  },
+  {
+   "id": "patchouli",
+   "nombre": "Patchouli",
+   "archivo": "Patchouli-1.20.1-85-FORGE.jar",
+   "tam": 642732,
+   "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+   "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar"
+  },
+  {
+   "id": "playerrevive",
+   "nombre": "PlayerRevive",
+   "archivo": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+   "tam": 5298162,
+   "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb",
+   "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/fUdn8MeF/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar"
+  },
+  {
+   "id": "polymorph",
+   "nombre": "Polymorph",
+   "archivo": "polymorph-forge-0.49.11+1.20.1.jar",
+   "tam": 301935,
+   "sha256": "cb633f3a3220ccfd00efbb57fb37bf7be44b5266195103af26add462fa71d86a",
+   "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/5lNATnbO/polymorph-forge-0.49.11%2B1.20.1.jar"
+  },
+  {
+   "id": "presencefootsteps",
+   "nombre": "Presence Footsteps [FORGE]",
+   "archivo": "Presence Footsteps FORGE 1.0.0.jar",
+   "tam": 5567573,
+   "sha256": "290cce2b6e9916c5713769fc830475d8a51e9745f5b33688e32a35dd10d43e37",
+   "opcional": true,
+   "url": "https://cdn.modrinth.com/data/dLfueQtY/versions/mru6MmJT/Presence%20Footsteps%20%5BFORGE%5D%201.0.0.jar"
+  },
+  {
+   "id": "prism",
+   "nombre": "Prism",
+   "archivo": "Prism-1.20.1-forge-1.0.5.jar",
+   "tam": 52205,
+   "sha256": "b1a576f920faeb2175f693e3ee7ba9e5ff0bcf0e404da29f1824ea3c66efd240",
+   "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/FFyss87M/Prism-1.20.1-forge-1.0.5.jar"
+  },
+  {
+   "id": "puzzleslib",
+   "nombre": "Puzzles Lib",
+   "archivo": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "tam": 1790007,
+   "sha256": "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd",
+   "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/hOfDHA4g/PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+  },
+  {
+   "id": "quark",
+   "nombre": "Quark",
+   "archivo": "Quark-4.0-462.jar",
+   "tam": 14935230,
+   "sha256": "c90b96f049d92825c4a103721988c80d72e5ad380d17be46a0f53e114874c478",
+   "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/DijQLauD/Quark-4.0-462.jar"
+  },
+  {
+   "id": "rats",
+   "nombre": "Rats",
+   "archivo": "Rats-1.20.1-8.1.3.jar",
+   "tam": 8437611,
+   "sha256": "9a73aa327f8d48a06208bb6f47f03799e061eac8714f09301df0ef5d34ca5f3c",
+   "url": "https://cdn.modrinth.com/data/CETpiisl/versions/EbBp44Gs/Rats-1.20.1-8.1.3.jar"
+  },
+  {
+   "id": "regions_unexplored",
+   "nombre": "Regions Unexplored",
+   "archivo": "RegionsUnexploredForge-0.5.6+1.20.1.jar",
+   "tam": 5726781,
+   "sha256": "5ba96a83d12c0e2eb3b22c0fa11262ff6d49ba8d2ebd03e1c59ab47ea7dcc2c6",
+   "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/XTrgsfIB/RegionsUnexploredForge-0.5.6%2B1.20.1.jar"
+  },
+  {
+   "id": "repurposed_structures",
+   "nombre": "Repurposed Structures",
+   "archivo": "repurposed_structures-7.1.25+1.20.1-forge.jar",
+   "tam": 8236925,
+   "sha256": "e252a6a5682ba9d2b362d81a429f7700bf79c7914adc51065af73cac9a581fcb",
+   "url": "https://cdn.modrinth.com/data/QDNS5oAT/versions/GgUh2Zx7/repurposed_structures-7.1.25%2B1.20.1-forge.jar"
+  },
+  {
+   "id": "",
+   "nombre": "Revamped Shipwrecks 1.1.0",
+   "archivo": "Revamped Shipwrecks 1.1.0.jar",
+   "tam": 6935951,
+   "sha256": "234b3d6b9e8193549e92f69b5b21f8549e2b5008155838d5815f64e37afefc01",
+   "url": "https://cdn.modrinth.com/data/ZnZ8uqXN/versions/olo0Q6nb/Revamped%20Shipwrecks%201.1.0.jar"
+  },
+  {
+   "id": "samurai_dynasty",
+   "nombre": "Samurai Dynasty",
+   "archivo": "samurai_dynasty-0.0.51-1.20.1-forge.jar",
+   "tam": 2267792,
+   "sha256": "be95a714c1d5b2e577cf2d05c6158782cc484951d08ef0ea17b3c31b80f544df",
+   "url": "https://cdn.modrinth.com/data/lMWJDrbO/versions/KzZfg6EC/samurai_dynasty-0.0.51-1.20.1-forge.jar"
+  },
+  {
+   "id": "searchables",
+   "nombre": "Searchables",
+   "archivo": "Searchables-forge-1.20.1-1.0.3.jar",
+   "tam": 77732,
+   "sha256": "461add180eb595004d3c9f5ac0ce337752e403077f96b38304800eadf01fb825",
+   "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar"
+  },
+  {
+   "id": "securitycraft",
+   "nombre": "SecurityCraft",
+   "archivo": "SecurityCraft-1.20.1-v1.10.2.1.jar",
+   "tam": 4995865,
+   "sha256": "f7c637b291cccd2c4a4f94048a6d08a48065c0618fec03043d6f9e15af27948a",
+   "url": "https://cdn.modrinth.com/data/v8jzRtAt/versions/PhNy7dJx/%5B1.20.1%5D%20SecurityCraft%20v1.10.2.1.jar"
+  },
+  {
+   "id": "sereneseasons",
+   "nombre": "Serene Seasons",
+   "archivo": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+   "tam": 160886,
+   "sha256": "57c99eb15acce34bc768279faa3f1d5fbb29715fa507a7bd50944dc1b0d9e315",
+   "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/WMrhrybF/SereneSeasons-forge-1.20.1-9.1.0.3.jar"
+  },
+  {
+   "id": "skinlayers3d",
+   "nombre": "3d-Skin-Layers",
+   "archivo": "skinlayers3d-forge-1.12.0-mc1.20.1.jar",
+   "tam": 2097005,
+   "sha256": "14649fd7be67f037227251b72cffa2b2e2c09f8a87b27e090615d7fa5f12c790",
+   "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/dLPnlqQ2/skinlayers3d-forge-1.12.0-mc1.20.1.jar"
+  },
+  {
+   "id": "smallships",
+   "nombre": "Small Ships",
+   "archivo": "smallships-2.0.2-forge-1.20.1.jar",
+   "tam": 2964478,
+   "sha256": "9296279c692e424bbd358bc37170708828ddb4c4f683a2074b5e9dfa867d13c8",
+   "url": "https://cdn.modrinth.com/data/rGWEHQrP/versions/9KNCbtCC/smallships-2.0.2-forge-1.20.1.jar"
+  },
+  {
+   "id": "sodium_dynamic_lights",
+   "nombre": "Sodium Dynamic Lights",
+   "archivo": "sodium_dynamic_lights-2.0.2+1.20.1-forge.jar",
+   "tam": 517683,
+   "sha256": "dd03e7598e2c72bf4ecb26fa58b1795c3b435f207bc1392dd3aaf31d5fba7c9e",
+   "opcional": true,
+   "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/l7RKog7p/sodium_dynamic_lights-2.0.2%2B1.20.1-forge.jar"
+  },
+  {
+   "id": "sodium_options_api",
+   "nombre": "Sodium Options API",
+   "archivo": "sodium_options_api-2.0.0+1.20.1-forge.jar",
+   "tam": 662200,
+   "sha256": "2def6d98352e4b5fe2b4415e44f585e5c594b5a84d4f014a4e5e47274c06f3e5",
+   "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/mkvdFezG/sodium_options_api-2.0.0%2B1.20.1-forge.jar"
+  },
+  {
+   "id": "solcarrot",
+   "nombre": "Spice of Life: Carrot Edition",
+   "archivo": "solcarrot-1.20.1-1.15.1.jar",
+   "tam": 104185,
+   "sha256": "629d6744c8d856c51c74c66eba4c252c6d62d392dbaf5b24ea690cd8f081e679",
+   "url": "https://edge.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar"
+  },
+  {
+   "id": "sophisticatedbackpacks",
+   "nombre": "Sophisticated Backpacks",
+   "archivo": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+   "tam": 1350084,
+   "sha256": "fd19ca401964a94ba0e8091fb41d12794349f4d58bdcbe0330a49cc5085298d5",
+   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/WVSWWqHW/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar"
+  },
+  {
+   "id": "sophisticatedcore",
+   "nombre": "Sophisticated Core",
+   "archivo": "sophisticatedcore-1.20.1-1.5.50.2543.jar",
+   "tam": 1817731,
+   "sha256": "8f36517c6380dda2b20bef97a03b80c98b073aef3c9bf18c269ade73b68f9dc4",
+   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/IW9FvZxV/sophisticatedcore-1.20.1-1.5.50.2543.jar"
+  },
+  {
+   "id": "sound_physics_remastered",
+   "nombre": "Sound Physics Remastered",
+   "archivo": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "tam": 206984,
+   "sha256": "1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108",
+   "opcional": true,
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
+  },
+  {
+   "id": "spark",
+   "nombre": "spark",
+   "archivo": "spark-1.10.53-forge.jar",
+   "tam": 3114590,
+   "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar"
+  },
+  {
+   "id": "storagedrawers",
+   "nombre": "Storage Drawers",
+   "archivo": "StorageDrawers-forge-1.20.1-12.15.1.jar",
+   "tam": 1205433,
+   "sha256": "471e36eebd8d422eb1b8033a6e15074647539895b4c2d5c46e2c45e6aa13a432",
+   "url": "https://cdn.modrinth.com/data/guitPqEi/versions/53npfO5m/StorageDrawers-forge-1.20.1-12.15.1.jar"
+  },
+  {
+   "id": "structure_gel",
+   "nombre": "Structure Gel API",
+   "archivo": "structure_gel-1.20.1-2.16.2.jar",
+   "tam": 966028,
+   "sha256": "1584a5aed31c0f63e53c29d53cf4e069cdabf358e785240cc500702dc5918e3e",
+   "url": "https://cdn.modrinth.com/data/T8TGycIQ/versions/xavY0MZc/structure_gel-1.20.1-2.16.2.jar"
+  },
+  {
+   "id": "supplementaries",
+   "nombre": "Supplementaries",
+   "archivo": "supplementaries-1.20-3.1.45-forge.jar",
+   "tam": 13687393,
+   "sha256": "120608f1a43a63701ba24f42f3d3fe2baa9e846b22d2483a5c5b3614c4e3bdca",
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar"
+  },
+  {
+   "id": "terrablender",
+   "nombre": "TerraBlender",
+   "archivo": "TerraBlender-forge-1.20.1-3.0.1.11.jar",
+   "tam": 107575,
+   "sha256": "63da472e55998162159ef3038ee9561bf5c23a4430e4155301cbecbf65d1e80a",
+   "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/IfcgopfA/TerraBlender-forge-1.20.1-3.0.1.11.jar"
+  },
+  {
+   "id": "terralith",
+   "nombre": "Terralith",
+   "archivo": "Terralith_1.20.x_v2.5.4.jar",
+   "tam": 3156901,
+   "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+   "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar"
+  },
+  {
+   "id": "toms_storage",
+   "nombre": "Tom",
+   "archivo": "toms_storage-1.20-1.7.1.jar",
+   "tam": 520148,
+   "sha256": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b",
+   "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/XELeoPjZ/toms_storage-1.20-1.7.1.jar"
+  },
+  {
+   "id": "too_many_bows",
+   "nombre": "Too Many Bows",
+   "archivo": "too_many_bows-forge-4.2.3.jar",
+   "tam": 1141232,
+   "sha256": "0dfe2d82c553eeec9b3639bd99ea0f006b8f65a2e5aa0a01607b37fa8a63dde3",
+   "url": "https://cdn.modrinth.com/data/FOiJ92uI/versions/FZdwAram/too_many_bows-forge-4.2.3.jar"
+  },
+  {
+   "id": "toughasnails",
+   "nombre": "Tough As Nails",
+   "archivo": "ToughAsNails-forge-1.20.1-9.2.0.171.jar",
+   "tam": 459479,
+   "sha256": "89c948acbfc377179156e1d6bde6c68f404b131f6f48fecce1943f8904de4de9",
+   "url": "https://cdn.modrinth.com/data/ge1sOdFH/versions/kWVOI0iS/ToughAsNails-forge-1.20.1-9.2.0.171.jar"
+  },
+  {
+   "id": "twilightforest",
+   "nombre": "The Twilight Forest",
+   "archivo": "twilightforest-1.20.1-4.3.2508-universal.jar",
+   "tam": 23332091,
+   "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+   "url": "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar"
+  },
+  {
+   "id": "txnilib",
+   "nombre": "TxniLib",
+   "archivo": "txnilib-2.1.0+1.20.1-forge.jar",
+   "tam": 719549,
+   "sha256": "e84b7687721f2bec7c89e858b175ac8b27c1c3d221f07bda426eeb05a194407f",
+   "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/TpKwaH5T/txnilib-2.1.0%2B1.20.1-forge.jar"
+  },
+  {
+   "id": "undeadnights",
+   "nombre": "UndeadNights",
+   "archivo": "UndeadNights-3.0.0-Forge-mc1.20.1.jar",
+   "tam": 434086,
+   "sha256": "19a78ae1b87ee8637317287efe69beabaf88077377c973e818cc6dccb798de54",
+   "url": "https://cdn.modrinth.com/data/g0mmcQV2/versions/jPrUg02V/UndeadNights-3.0.0-Forge-mc1.20.1.jar"
+  },
+  {
+   "id": "uranus",
+   "nombre": "Uranus",
+   "archivo": "uranus-2.2.7-1.20.1-forge.jar",
+   "tam": 823697,
+   "sha256": "ec246f2323c0fa468f1474ee2b51b6d0217f6024bcd65ee0f96d98198190d29a",
+   "url": "https://edge.forgecdn.net/files/10400/125/uranus-2.2.7-1.20.1-forge.jar"
+  },
+  {
+   "id": "visualworkbench",
+   "nombre": "Visual Workbench",
+   "archivo": "VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+   "tam": 82557,
+   "sha256": "915f226fa14ce274879487dd14f38af5c57e1a9ada85099501134c4c8a03897a",
+   "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/qaWEHDC3/VisualWorkbench-v8.0.1-1.20.1-Forge.jar"
+  },
+  {
+   "id": "xaerominimap",
+   "nombre": "Xaero",
+   "archivo": "xaerominimap-forge-1.20.1-26.6.0.jar",
+   "tam": 2196194,
+   "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar"
+  },
+  {
+   "id": "xaeroworldmap",
+   "nombre": "Xaero",
+   "archivo": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+   "tam": 1429424,
+   "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+  },
+  {
+   "id": "yungsapi",
+   "nombre": "YUNG",
+   "archivo": "YungsApi-1.20-Forge-4.0.6.jar",
+   "tam": 370524,
+   "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+   "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar"
+  },
+  {
+   "id": "betterdeserttemples",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+   "tam": 918012,
+   "sha256": "5a74294725232c665b908af6e25224d111550cf69d74613e415b9f48ff150d16",
+   "url": "https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar"
+  },
+  {
+   "id": "betterdungeons",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "tam": 792381,
+   "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+   "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+  },
+  {
+   "id": "betterjungletemples",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+   "tam": 806652,
+   "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d",
+   "url": "https://cdn.modrinth.com/data/z9Ve58Ih/versions/CXQc6EnZ/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar"
+  },
+  {
+   "id": "bettermineshafts",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "tam": 492998,
+   "sha256": "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc",
+   "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+  },
+  {
+   "id": "betterfortresses",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "tam": 619255,
+   "sha256": "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51",
+   "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar"
+  },
+  {
+   "id": "betteroceanmonuments",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+   "tam": 1033262,
+   "sha256": "bea2640c4afeb5231362a756d886ca4f246c7951175c91348272b3ce5d483bae",
+   "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/SN4iZ7wf/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar"
+  },
+  {
+   "id": "betterstrongholds",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "tam": 473564,
+   "sha256": "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4",
+   "url": "https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
+  },
+  {
+   "id": "betterwitchhuts",
+   "nombre": "YUNG",
+   "archivo": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+   "tam": 179190,
+   "sha256": "24b3bdc844755e8a39571b5000d8dd829543f7b150d154016ccd926e47d06a71",
+   "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar"
+  },
+  {
+   "id": "zeta",
+   "nombre": "Zeta",
+   "archivo": "Zeta-1.0-31.jar",
+   "tam": 1006518,
+   "sha256": "cd1786902a79434f8fd762d741019d9c8a79725fef7e30a89c153c934e1e6a9e",
+   "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/mSER3jBI/Zeta-1.0-31.jar"
+  }
+ ]
+}
