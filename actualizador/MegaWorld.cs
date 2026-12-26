@@ -34,7 +34,7 @@ class Plan {
 }
 
 static class Motor {
-    public const int VERSION = 8; public const int FORMATO = 1;
+    public const int VERSION = 9; public const int FORMATO = 1;
     public static string Casa = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MegaWorld"), Datos = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
     static readonly JavaScriptSerializer J = new JavaScriptSerializer { MaxJsonLength = 1 << 26 };
 
@@ -256,7 +256,7 @@ class Pide : Form {
     public string ip, web; readonly TextBox t = new TextBox(); readonly Label m = new Label(); readonly Boton si = new Boton(), no = new Boton(); bool prueba;
     public Pide(Sobre so, float s, Icon ic, string sin) {
         Func<double, int> P = x => (int)Math.Round(x * s); Text = "MegaWorld"; Icon = ic; AutoScaleMode = AutoScaleMode.None; ClientSize = new Size(P(430), P(196)); FormBorderStyle = FormBorderStyle.FixedDialog; MaximizeBox = MinimizeBox = false; ShowInTaskbar = false; StartPosition = FormStartPosition.CenterParent; BackColor = Color.FromArgb(22, 24, 32); ForeColor = Color.FromArgb(236, 238, 244); Font = new Font("Segoe UI", 9.5f);
-        var g = new Label { Text = "Clave del modpack", Font = new Font("Segoe UI Semibold", 13f) }; g.SetBounds(P(20), P(14), P(390), P(28)); m.Text = "Te la da quien te pasó el modpack. No es la de encender el servidor."; m.ForeColor = Color.FromArgb(160, 167, 184); m.SetBounds(P(21), P(46), P(390), P(22));
+        var g = new Label { Text = "Clave del modpack", Font = new Font("Segoe UI Semibold", 13f) }; g.SetBounds(P(20), P(14), P(390), P(28)); m.Text = "Te la da quien te pasó el modpack. No es la de la página."; m.ForeColor = Color.FromArgb(160, 167, 184); m.SetBounds(P(21), P(46), P(390), P(22));
         t.UseSystemPasswordChar = true; t.Font = new Font("Segoe UI", 12f); t.BackColor = Color.FromArgb(38, 42, 54); t.ForeColor = ForeColor; t.BorderStyle = BorderStyle.FixedSingle; t.SetBounds(P(22), P(78), P(386), P(30));
         si.Text = "Continuar"; si.Font = new Font("Segoe UI Semibold", 10.5f); si.SetBounds(P(238), P(136), P(170), P(38)); no.Text = sin; no.fondo = Color.FromArgb(48, 53, 68); no.Font = new Font("Segoe UI", 9.5f); no.SetBounds(P(22), P(136), P(170), P(38));
         Controls.AddRange(new Control[] { g, m, t, si, no }); no.Click += (o, e) => { if (!prueba) DialogResult = DialogResult.No; }; Action va = () => {
