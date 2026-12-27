@@ -1,0 +1,5 @@
+Nuevo: Piedras de viaje (Waystones). Viajar no gasta experiencia.
+Nuevo: Los cofres de estructuras dan botín a cada jugador.
+Nuevo: Granjas compactas de criaturas (Tiny Mob Farm), con gólem incluido.
+Nuevo: Varita de construcción y tala del árbol entero, que gasta más el hacha.
+Tumbas: Solo las rompe su dueño. Al recogerla se van el papel y la marca del mapa.
