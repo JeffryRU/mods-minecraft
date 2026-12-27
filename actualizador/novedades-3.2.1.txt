@@ -1,0 +1,3 @@
+Tala: Ya caen los árboles de todos los mods, y sin tirones.
+Tala: Una casa nunca se tala. Los troncos que pone un jugador caen de uno en uno.
+Nuevo: Escribe /registro para ver de quién es un cofre, quién picó algo o quién cogió qué.
