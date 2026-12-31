@@ -1,13 +1,14 @@
 {
  "formato": 1,
- "version": "3.2.1",
+ "version": "3.3",
  "minimo": "3.0",
- "fecha": "2026-12-27",
+ "fecha": "2026-12-31",
  "web": "",
  "novedades": [
-  "Tala: Ya caen los árboles de todos los mods, y sin tirones.",
-  "Tala: Una casa nunca se tala. Los troncos que pone un jugador caen de uno en uno.",
-  "Nuevo: Escribe /registro para ver de quién es un cofre, quién picó algo o quién cogió qué."
+  "Nuevo: Relics. Reliquias con poderes que salen en los cofres y se ponen en las ranuras de accesorios.",
+  "Reliquias: Pulsa Alt izquierdo para mostrar sus poderes. Si te choca con otra tecla, cámbiala en Controles.",
+  "Se retira: Las piedras de viaje, el botín por jugador, las granjas compactas, la varita y la tala de la 3.2, porque el servidor no las lleva.",
+  "Aviso: Hace falta esta versión para entrar al servidor."
  ],
  "programa": {
   "version": 10,
@@ -16,13 +17,22 @@
  },
  "anteriores": [
   "AmbientSounds_FORGE_v6.4.0_mc1.20.1.jar",
+  "FallingTree-1.20.1-4.3.6.jar",
   "azurelib-neo-1.20.1-3.2.14.jar",
+  "balm-forge-1.20.1-7.3.44.jar",
   "carryon-forge-1.20.1-2.1.2.7.jar",
-  "megaworld-arreglos-1.0.0.jar",
+  "constructionwand-1.20.1-2.11.jar",
+  "lootr-forge-1.20-0.7.35.94.jar",
   "megaworld-arreglos-1.1.0.jar",
+  "megaworld-arreglos-1.1.1.jar",
   "minecraft-comes-alive-7.7.5+1.20.1-universal.jar",
   "moonlight-1.20-2.16.39-forge.jar",
-  "sophisticatedcore-1.20.1-1.5.49.2538.jar"
+  "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+  "sophisticatedcore-1.20.1-1.5.49.2538.jar",
+  "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+  "tinymobfarm-1.4.1-1.20.1-forge.jar",
+  "uilib-0.3.6-forge.jar",
+  "waystones-forge-1.20.1-14.1.21.jar"
  ],
  "conserva": [
   "tlskincape"
@@ -178,14 +188,6 @@
    "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/e4ZiVdR5/azurelib-neo-1.20.1-3.2.16.jar"
   },
   {
-   "id": "balm",
-   "nombre": "Balm",
-   "archivo": "balm-forge-1.20.1-7.3.44.jar",
-   "tam": 561741,
-   "sha256": "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810",
-   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar"
-  },
-  {
    "id": "biomesoplenty",
    "nombre": "Biomes O",
    "archivo": "BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
@@ -248,14 +250,6 @@
    "tam": 382083,
    "sha256": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c",
    "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/gBDsc134/comforts-forge-6.4.0%2B1.20.1.jar"
-  },
-  {
-   "id": "constructionwand",
-   "nombre": "Construction Wand",
-   "archivo": "constructionwand-1.20.1-2.11.jar",
-   "tam": 210312,
-   "sha256": "b55ca6f0e734bad848adb06949675136f1d05cb4fb3efdde084c9842c40e1eec",
-   "url": "https://cdn.modrinth.com/data/bV2crgLh/versions/XCgKj8gL/constructionwand-1.20.1-2.11.jar"
   },
   {
    "id": "controlling",
@@ -465,14 +459,6 @@
    "tam": 2249680,
    "sha256": "0cdead21f9a70517ada89eb4cdcdd25d96ce7666afadf45b84e8180109a556a3",
    "url": "https://cdn.modrinth.com/data/hB899VmG/versions/vPrmURi1/exposure-forge-1.20.1-1.9.24.jar"
-  },
-  {
-   "id": "fallingtree",
-   "nombre": "FallingTree",
-   "archivo": "FallingTree-1.20.1-4.3.6.jar",
-   "tam": 401913,
-   "sha256": "3ecc00200276cf5f57e991232292c23c242f3bf32186ef7c7aa5df89d81677a7",
-   "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/SLGqTNx5/FallingTree-1.20.1-4.3.6.jar"
   },
   {
    "id": "farmersdelight",
@@ -755,14 +741,6 @@
    "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar"
   },
   {
-   "id": "lootr",
-   "nombre": "Lootr",
-   "archivo": "lootr-forge-1.20-0.7.35.94.jar",
-   "tam": 463485,
-   "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
-   "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar"
-  },
-  {
    "id": "mcwbridges",
    "nombre": "Macaw",
    "archivo": "mcw-bridges-3.1.2-mc1.20.1forge.jar",
@@ -821,10 +799,10 @@
   {
    "id": "mwarreglos",
    "nombre": "MegaWorld: Arreglos",
-   "archivo": "megaworld-arreglos-1.1.1.jar",
-   "tam": 72926,
-   "sha256": "41a520a7df6f91018c4c356da12f50a19d634910e24558147467daecb9b928f7",
-   "url": "archivos/41a520a7df6f9101.jar"
+   "archivo": "megaworld-arreglos-1.0.0.jar",
+   "tam": 16073,
+   "sha256": "66df8f59450265d5517d2ff893e52fb823475543c80a5f53ff2ff2ce010a01a1",
+   "url": "archivos/66df8f59450265d5.jar"
   },
   {
    "id": "",
@@ -923,6 +901,14 @@
    "url": "https://cdn.modrinth.com/data/fU7jbFHc/versions/7sZmDObM/obscure_api-18.jar"
   },
   {
+   "id": "octolib",
+   "nombre": "OctoLib",
+   "archivo": "OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+   "tam": 425388,
+   "sha256": "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259",
+   "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/DIrIERJm/OctoLib-FORGE-0.5.0.2%2B1.20.1.jar"
+  },
+  {
    "id": "oculus",
    "nombre": "Oculus",
    "archivo": "oculus-mc1.20.1-1.8.0.jar",
@@ -937,14 +923,6 @@
    "tam": 181357,
    "sha256": "f44112ed556dcde6fd01cb7f4ae8fa518e4ff167ba3554465410198dbcd27188",
    "url": "https://cdn.modrinth.com/data/g8NOG5OR/versions/rs8XaUUr/Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.4.jar"
-  },
-  {
-   "id": "packetfixer",
-   "nombre": "PacketFixer",
-   "archivo": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
-   "tam": 188661,
-   "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce",
-   "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
   },
   {
    "id": "particular",
@@ -1026,6 +1004,14 @@
    "tam": 5726781,
    "sha256": "5ba96a83d12c0e2eb3b22c0fa11262ff6d49ba8d2ebd03e1c59ab47ea7dcc2c6",
    "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/XTrgsfIB/RegionsUnexploredForge-0.5.6%2B1.20.1.jar"
+  },
+  {
+   "id": "relics",
+   "nombre": "Relics",
+   "archivo": "relics-1.20.1-0.8.0.13.jar",
+   "tam": 1521089,
+   "sha256": "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f",
+   "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/C7tM1LJR/relics-1.20.1-0.8.0.13.jar"
   },
   {
    "id": "repurposed_structures",
@@ -1166,14 +1152,6 @@
    "url": "https://cdn.modrinth.com/data/T8TGycIQ/versions/xavY0MZc/structure_gel-1.20.1-2.16.2.jar"
   },
   {
-   "id": "supermartijn642configlib",
-   "nombre": "SuperMartijn642",
-   "archivo": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
-   "tam": 206584,
-   "sha256": "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3",
-   "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
-  },
-  {
    "id": "supplementaries",
    "nombre": "Supplementaries",
    "archivo": "supplementaries-1.20-3.1.45-forge.jar",
@@ -1196,14 +1174,6 @@
    "tam": 3156901,
    "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
    "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar"
-  },
-  {
-   "id": "tinymobfarm",
-   "nombre": "Tiny Mob Farm",
-   "archivo": "tinymobfarm-1.4.1-1.20.1-forge.jar",
-   "tam": 81047,
-   "sha256": "5fec51f4687d3ffaf824df2ab2c5f8eaad1be30f53b25993afe8f1db1a950900",
-   "url": "https://cdn.modrinth.com/data/fhAM8VCH/versions/JyzdfHBt/tinymobfarm-1.4.1-1.20.1-forge.jar"
   },
   {
    "id": "toms_storage",
@@ -1246,14 +1216,6 @@
    "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/TpKwaH5T/txnilib-2.1.0%2B1.20.1-forge.jar"
   },
   {
-   "id": "uilib",
-   "nombre": "UI Lib",
-   "archivo": "uilib-0.3.6-forge.jar",
-   "tam": 204649,
-   "sha256": "30c909bee218458756ec8fe54d66eae2862d2735900b9d10c3c443f973f098ce",
-   "url": "https://cdn.modrinth.com/data/AOEDs9Al/versions/GizE27iH/uilib-0.3.6-forge.jar"
-  },
-  {
    "id": "undeadnights",
    "nombre": "UndeadNights",
    "archivo": "UndeadNights-3.0.0-Forge-mc1.20.1.jar",
@@ -1276,14 +1238,6 @@
    "tam": 82557,
    "sha256": "915f226fa14ce274879487dd14f38af5c57e1a9ada85099501134c4c8a03897a",
    "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/qaWEHDC3/VisualWorkbench-v8.0.1-1.20.1-Forge.jar"
-  },
-  {
-   "id": "waystones",
-   "nombre": "Waystones",
-   "archivo": "waystones-forge-1.20.1-14.1.21.jar",
-   "tam": 536782,
-   "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
-   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar"
   },
   {
    "id": "xaerominimap",

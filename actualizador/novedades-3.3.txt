@@ -1,0 +1,4 @@
+Nuevo: Relics. Reliquias con poderes que salen en los cofres y se ponen en las ranuras de accesorios.
+Reliquias: Pulsa Alt izquierdo para mostrar sus poderes. Si te choca con otra tecla, cámbiala en Controles.
+Se retira: Las piedras de viaje, el botín por jugador, las granjas compactas, la varita y la tala de la 3.2, porque el servidor no las lleva.
+Aviso: Hace falta esta versión para entrar al servidor.
